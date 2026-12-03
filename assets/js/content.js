@@ -730,7 +730,6 @@ LNPC.openItems = {
     { t: 'ul', x: [
       'Saved camera positions for the Rally Bar Mini: discussed, not yet set up.',
       'The exact values of the four Zoom settings under Audio and then Advanced. The two Windows ones are confirmed Off; the other two are from memory.',
-      'Photos from Luke of each mixer screen in the guest mic walkthrough, and exactly which control sends a channel to the house, the stream and hearing assistance.',
       'The name and number of the scene set up for the Presbytery meeting.',
       'Showing a video with sound has been worked out on paper but not yet tried in the sanctuary.',
       'Whether the cart computer’s sound can be fed into the mixer, so clips play through the main speakers and reach the hearing assistance receivers.'
@@ -745,6 +744,7 @@ LNPC.openItems = {
       '**Auri Manager**: the admin software is Audio Logic’s tool, not something LNPC uses. Deliberately left out of this guide.',
       '**Mixer scenes**: `ALS-Starting File` (scene B02) is the everyday default. A second scene now exists for the Presbytery meeting.',
       '**Instrument mics**: the two KSM137s do need 48V phantom power, confirmed with Luke against the Shure paperwork.',
+      '**Sending a mic to the room, stream and hearing assistance**: the SEND TO AUX screen. AUX 1 is Stream, AUX 2 is H.A., AUX 3 and 4 are Out 1 and Out 2 for the room.',
       '**Auracast broadcast name**: confirmed as `Auri lnpc` off a live receiver screen.',
       '**TV input**: the streaming computer is on `HDMI-1`.',
       '**Hearing assistance receivers**: the charging dock lives near the rear south entrance to the sanctuary.'
@@ -782,7 +782,8 @@ LNPC.addMic = {
   title: 'Adding a mic for a guest musician',
   lede: 'For when someone brings a cello, a violin, or a second voice. About ten minutes at the rack, and far easier before people arrive than during the prelude.',
   intro: [
-    { t: 'p', x: 'Luke from Audio Logic Systems walked us through this at the rack. What follows is that walkthrough written down. Photos of each screen are on their way and will be added here.' },
+    { t: 'p', x: 'These are Luke’s steps from Audio Logic Systems, with his photos of each screen. His example is the first instrument mic, plugged into **Plate 1**, which is **channel 7**.' },
+    { t: 'note', label: 'The three that matter most', x: 'In Luke’s words, the most important steps are: phantom power on for the microphone, the channel turned on, and the gain set so the instrument sits in the middle bar. Get the gain right and the rest is easy to mix.' },
 
     { t: 'h', x: 'Before you start: does this mic need power?' },
     { t: 'p', x: 'Some microphones need the mixer to send power to them down the cable. It is called **phantom power**, and on the mixer it is a button marked **+48V**. Other mics should not be given it. So the first job is knowing which kind you are holding.' },
@@ -795,8 +796,7 @@ LNPC.addMic = {
       ['A keyboard, or anything with its own power', 'No'],
       ['A guest’s own mic that you don’t recognize', 'Ask them']
     ]},
-    { t: 'note', label: 'How we know about the instrument mics', x: 'Luke’s first guess was that they would not need it. Then we checked the Shure paperwork, which says phantom, 48 volts. So it is on for both of them.' },
-    { t: 'note', label: 'If nobody knows', x: 'Leave it off and try the mic. One that needs power simply stays silent without it, which is easy to spot and does no harm. Luke’s rule is the same as Yamaha’s: don’t switch it on for anything that doesn’t need it.' }
+    { t: 'note', label: 'If nobody knows', x: 'Leave it off and try the mic. One that needs power simply stays silent without it, which is easy to spot and does no harm. Don’t switch it on for anything that doesn’t need it.' }
   ],
   steps: [
     {
@@ -804,75 +804,126 @@ LNPC.addMic = {
       title: 'Plug the mic in',
       body: [
         { t: 'p', x: 'Instrument mics go into the row of sockets on the rack marked **Plate 1** to **Plate 10**. Use **Plate 1** for the first mic and **Plate 2** for the second.' },
-        { t: 'p', x: 'Do this before you touch anything on the screen. Cables go in and come out only while the +48V button is off.' },
+        { t: 'p', x: 'Plug in before you touch anything on the screen. Cables go in and come out only while +48V is off.' },
         { t: 'note', label: 'Singing rather than playing?', x: 'A vocal mic at the front can go into **Side Pulpit 2**, which is already live with its level set. None of the steps below are needed for that.' }
       ]
     },
     {
       id: 'find',
-      title: 'Find that channel on the screen',
+      title: 'Find the channel on the Home screen',
       body: [
-        { t: 'p', x: 'Press **Home**. The channels are named after the sockets, so the mic in Plate 1 is the channel labeled **Plate 1**, which is CH7. Plate 2 is CH8.' },
-        { t: 'p', x: 'Touch the top of that channel’s strip to open its settings. Line your finger up beside it before you press. The strips are narrow, and it is easy to open the one next door by mistake.' }
-      ]
-    },
-    {
-      id: 'power',
-      title: 'Switch on 48V, if this mic needs it',
-      body: [
-        { t: 'p', x: 'Pull that channel’s level all the way down first. Then touch **+48V**. The button turns **red** when it is on.' },
-        { t: 'p', x: 'For the two KSM137s, that means on for both Plate 1 and Plate 2. For a mic that doesn’t need it, skip this step and leave the button gray.' },
-        { t: 'warn', label: 'Red, but still silent?', x: 'There is a separate **+48V Master** switch in the mixer’s setup screen. While that is off, no channel gets power whatever its own button says.' }
+        { t: 'p', x: 'Press **Home**. The channels are named after the sockets, so the mic in Plate 1 is the channel labeled **Plate 1**, which is CH 7. Plate 2 is CH 8.' },
+        { t: 'img', src: 'assets/img/addmic-1-find.jpg', w: 900, h: 785,
+          alt: 'The mixer Home screen showing eight channel faders, with a finger on the name tab of channel 7, Plate 1',
+          caption: 'Touch the name tab at the bottom of the channel. Line your finger up first, the strips are narrow.' }
       ]
     },
     {
       id: 'on',
-      title: 'Make sure the channel is on',
+      title: 'Open the channel and make sure it is on',
       body: [
-        { t: 'p', x: 'Each channel has an **ON** button above its fader, and it should be lit. The Plate channels are normally left on with their faders pulled right down, so there is usually nothing to do here. Check anyway.' }
+        { t: 'p', x: 'Touching the name opens that channel’s own screen, called **CH VIEW**. The **ON** button near the top right should be lit. If it isn’t, touch it.' },
+        { t: 'img', src: 'assets/img/addmic-2-on.jpg', w: 900, h: 785,
+          alt: 'The CH VIEW screen for channel 7, Plate 1, with a finger on the ON button at the top right',
+          caption: 'CH VIEW for Plate 1. The ON button is top right.' }
+      ]
+    },
+    {
+      id: 'fader',
+      title: 'Turn the channel up',
+      body: [
+        { t: 'p', x: 'Drag the fader on the right of the same screen up from the bottom. You will set it properly once you can hear the instrument, so somewhere a little below the top is fine for now.' },
+        { t: 'img', src: 'assets/img/addmic-3-fader.jpg', w: 900, h: 785,
+          alt: 'The CH VIEW screen with a finger on the channel fader at the right, reading minus 4.75',
+          caption: 'The fader is on the right. Luke’s is at about -5.' }
       ]
     },
     {
       id: 'gain',
-      title: 'Set the gain',
+      title: 'Open the gain settings',
       body: [
-        { t: 'p', x: 'Gain is how much the mixer boosts the mic before anything else happens to it. Ask the musician to play the way they will in the service, not politely.' },
-        { t: 'p', x: 'Raise the gain while you watch the small meter beside it, the one that runs left to right. It lights green as sound arrives. You are aiming for the green to reach the **middle bar**.' },
-        { t: 'ul', x: [
-          'Barely flickering at the left: too low. Turn it up.',
-          'Past the middle: too much. Bring it back.',
-          'These mics want the gain fairly high, so don’t be alarmed by the number.'
-        ]},
-        { t: 'note', label: 'The manual agrees', x: 'Yamaha calls that meter the GainFinder, and its instruction is the same as Luke’s: adjust the gain until the center lights up.' }
+        { t: 'p', x: 'On the left of CH VIEW is a box marked **HA** with a round knob in it. That knob is the gain. Touch it to open the **INPUT** screen.' },
+        { t: 'img', src: 'assets/img/addmic-4-gain.jpg', w: 900, h: 785,
+          alt: 'The CH VIEW screen with a finger on the round gain knob in the HA box at the left',
+          caption: 'The round knob in the HA box.' }
       ]
     },
     {
-      id: 'sends',
-      title: 'Send it to the room, the stream and hearing assistance',
+      id: 'power',
+      title: 'Turn on phantom power, if the mic needs it',
       body: [
-        { t: 'p', x: 'Every channel goes to three places, and each has its own level.' },
-        { t: 'rows', x: [
-          ['The stream (Zoom)', 'Was already all the way up'],
-          ['Hearing assistance', 'Check it, raise if needed'],
-          ['The house speakers', 'Raise until it sounds right']
+        { t: 'p', x: 'Touch the **+48V** button. It turns **orange** when it is on. For the two KSM137s, yes. For a mic that doesn’t need it, skip this and leave the button gray.' },
+        { t: 'img', src: 'assets/img/addmic-5-48v.jpg', w: 900, h: 785,
+          alt: 'The INPUT screen for channel 7 with the +48V button lit orange and the analog gain slider at plus 24',
+          caption: '+48V lit orange. The gain slider sits just below it.' },
+        { t: 'warn', label: 'A pop to avoid', x: 'Yamaha’s manual advises pulling the channel down before switching +48V on or off, because doing it with the channel up can make a loud pop in the speakers. If you raised the fader in the last step, drop it back down, press +48V, then bring it up again.' },
+        { t: 'note', label: 'Orange, but still silent?', x: 'There is a separate **+48V Master** switch in the mixer’s setup screen. While that is off, no channel gets power whatever its own button says.' }
+      ]
+    },
+    {
+      id: 'level',
+      title: 'Set the gain so it sits in the middle bar',
+      body: [
+        { t: 'p', x: 'Above the +48V button is a little set of five upright bars. They light as sound arrives. Ask the musician to play the way they will in the service, not politely, and drag the **A.Gain** slider until it is the **middle bar** that lights.' },
+        { t: 'ul', x: [
+          'Only the left bars lighting: too low. Slide it right.',
+          'The bars right of the middle lighting: too much. Slide it back.'
         ]},
-        { t: 'p', x: 'Luke pointed out that the house has a **left and a right**. Turn up both, or half the room gets nothing.' },
-        { t: 'open', x: 'Exactly which screen and which control does each of these is the part that needs Luke’s photos. Until they are here, the mixer page describes the other way in, using the knobs.' },
-        { t: 'jump', to: '#/mixer', icon: '🎛️', x: 'Three destinations, one channel' }
+        { t: 'img', src: 'assets/img/addmic-6-level.jpg', w: 900, h: 785,
+          alt: 'The INPUT screen with a finger dragging the A.Gain slider, which reads plus 15',
+          caption: 'Dragging the A.Gain slider. Luke’s cello mic ended up near +24.' },
+        { t: 'note', label: 'Set it by the bars, not the number', x: 'Luke landed around **+24** for an instrument mic, but every instrument and player is different. The middle bar is the target. The manual calls these bars the GainFinder and says the same thing.' }
+      ]
+    },
+    {
+      id: 'routing',
+      title: 'Go back to CH VIEW and open the routing',
+      body: [
+        { t: 'p', x: 'Go back to the channel screen. On its right-hand side is a strip of small level bars. Touch it to open **SEND TO AUX**, which is where you decide where this mic is heard.' },
+        { t: 'img', src: 'assets/img/addmic-7-routing.jpg', w: 900, h: 785,
+          alt: 'The CH VIEW screen with a finger on the routing strip at the far right',
+          caption: 'The routing strip on the far right of CH VIEW.' }
+      ]
+    },
+    {
+      id: 'stream',
+      title: 'Turn it up for the stream and for hearing assistance',
+      body: [
+        { t: 'p', x: 'Each column on SEND TO AUX is one place the mic can go. The names are at the bottom.' },
+        { t: 'rows', x: [
+          ['AUX 1, Stream', 'Zoom and the people at home'],
+          ['AUX 2, H.A.', 'The hearing assistance receivers'],
+          ['AUX 3, Out 1', 'The room, one side'],
+          ['AUX 4, Out 2', 'The room, the other side']
+        ]},
+        { t: 'p', x: 'Bring **Stream** and **H.A.** up to a good level.' },
+        { t: 'img', src: 'assets/img/addmic-8-stream.jpg', w: 900, h: 785,
+          alt: 'The SEND TO AUX screen with Stream at minus 1.10 and H.A. at 0, Out 1 and Out 2 still at minus infinity, and a finger on the Stream column',
+          caption: 'Stream and H.A. up. Out 1 and Out 2 are still all the way down.' }
+      ]
+    },
+    {
+      id: 'room',
+      title: 'Do the same for the room, using Out 1 and Out 2',
+      body: [
+        { t: 'p', x: 'Bring up **Out 1** and **Out 2**. They are the two sides of the room, so turn up both, or half the congregation hears nothing.' },
+        { t: 'img', src: 'assets/img/addmic-9-room.jpg', w: 900, h: 785,
+          alt: 'The SEND TO AUX screen with Out 1 at minus 7.55 and Out 2 at minus 4.10, and a finger on Out 2',
+          caption: 'Out 1 and Out 2 both up.' }
       ]
     },
     {
       id: 'second',
-      title: 'Do the same for the second mic',
+      title: 'Second mic? Same again on Plate 2',
       body: [
-        { t: 'p', x: 'Plate 2, same steps: 48V, gain to the middle, three destinations. You will usually be using the two instrument mics together.' },
-        { t: 'note', label: 'Telling them apart', x: 'While you work, one will be turned up in the house and the other still down. That is the quickest way to see which channel you are on.' }
+        { t: 'p', x: 'Plate 2 is CH 8. Same steps: on, 48V, gain to the middle bar, then the four sends. You will usually use the two instrument mics together.' }
       ]
     },
     {
       id: 'listen',
-      title: 'Listen in all three places',
+      title: 'Listen, and adjust as you go',
       body: [
+        { t: 'p', x: 'You are ready. You may need to adjust it during a rehearsal or the service itself to get it sitting right.' },
         { t: 'ul', x: [
           '**In the room.** Stand where people sit, not at the rack.',
           '**Online.** Join the meeting on a phone with earbuds in, or ask someone at home.',
@@ -882,27 +933,26 @@ LNPC.addMic = {
     },
     {
       id: 'after',
-      title: 'Afterwards, put it all back',
+      title: 'When you are finished',
       body: [
         { t: 'ol', x: [
-          'Pull both levels all the way down.',
-          'Switch **+48V** off on both channels.',
-          'Only then unplug the mics, and put them back in their case.',
-          'Recall **`ALS-Starting File`** so the mixer is back to normal for next Sunday.'
+          'Turn the channel **off**, with the ON button.',
+          'Turn **+48V** off.',
+          'Then unplug the mic and put it back in its case.'
         ]},
-        { t: 'jump', to: '#/help/mixer-changed', icon: '🔧', x: 'How to recall the starting scene' }
+        { t: 'note', label: 'Leave the levels where they are', x: 'Luke’s advice is to leave the gain and all the levels as you set them. Next time the channel only needs turning on and +48V switching back on, which saves most of the work.' }
       ]
     }
   ],
   after: [
     { t: 'h', x: 'Worth knowing' },
-    { t: 'warn', label: 'Recalling a scene undoes all of this', x: 'When a scene was recalled at the end of the walkthrough, Plate 1 went straight back to all the way down. Anything you set up by hand lasts only until the next recall. So don’t recall between setting up and the service, and do recall once it is over.' },
-    { t: 'note', label: 'Keeping a setup for next time', x: 'A setup you will want again, Christmas with the string players say, can be stored as a scene of its own. Open **Scenes**, touch a **blank** row, touch **Store**, give it a name and press OK. Always a blank row. Never store over `ALS-Starting File`.' },
+    { t: 'warn', label: 'Recalling a scene can undo all of this', x: 'Settings made by hand last until somebody recalls a scene. When a scene was recalled during the first walkthrough, Plate 1 went straight back to all the way down. So don’t recall between setting up and the service.' },
+    { t: 'note', label: 'Keeping a setup for good', x: 'A setup you will want again, Christmas with the string players say, can be stored as a scene of its own. Open **Scenes**, touch a **blank** row, touch **Store**, name it and press OK. Always a blank row, so nothing existing gets overwritten.' },
 
     { t: 'h', x: 'Settings for other kinds of mic' },
     { t: 'ul', x: [
       'Every Plate channel has its own gain and its own tone controls, so nothing you do on Plate 1 changes any other mic.',
-      '**A handheld singing mic on a Plate:** the same steps without the 48V. The gain will land somewhere different, so set it by the meter rather than copying a number.',
+      '**A handheld singing mic on a Plate:** the same steps without the 48V. The gain will land somewhere different, so set it by the bars rather than copying a number.',
       '**Something loud with its own volume,** a keyboard for instance: start with the gain low and come up.',
       '**The wireless mics, the lectern, the piano and the Side Pulpit jacks** are already set. Leave their gain alone.'
     ]},
