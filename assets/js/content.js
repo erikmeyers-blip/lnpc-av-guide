@@ -111,7 +111,7 @@ LNPC.operator = {
         { t: 'img', src: 'assets/img/rack.jpg', w: 737, h: 1000,
           alt: 'The equipment rack from the front, with the wireless receivers at the top, the power conditioner below them carrying a green dot beside its switch, then the Yamaha mixer, the amplifier, the row of Plate sockets and two more amplifiers',
           caption: 'The rack, top to bottom. The green dot is on the **power strip, second from the top**, next to its switch.' },
-        { t: 'note', label: 'The green dots are the instructions', x: 'A green dot means *this one is yours to press*. Anything without one isn’t. Every level, knob and cable in that rack is already set the way it should be, so there is nothing else in there you need to touch, or should.' },
+        { t: 'note', label: 'Only press the green dots', x: 'A green dot marks a button you press. Leave everything else in the rack alone. The levels, knobs and cables are already set.' },
         { t: 'note', label: 'You don’t turn on the mics', x: 'Every microphone comes up already live when the rack powers on. There are no individual mic switches to remember.' },
         { t: 'note', label: 'The wireless box stays on', x: 'The wireless access point on top of the rack is **not** on this button. It stays powered all the time, because it is slow to boot. Nothing to do with it on a normal Sunday.' }
       ]
@@ -140,7 +140,7 @@ LNPC.operator = {
       id: 'zoom',
       title: 'Open Zoom and check the settings',
       body: [
-        { t: 'p', x: 'This is the step most worth slowing down for. Everything else is a button; this one has six things to confirm.' },
+        { t: 'p', x: 'Take your time on this step. There are six settings to check.' },
         { t: 'ol', x: [
           'Open **Zoom Workplace**. It’s already signed in with the church’s account, so no login needed.',
           'Click **New Meeting** for an ordinary Sunday, or open the meeting that’s already scheduled.',
@@ -154,7 +154,7 @@ LNPC.operator = {
           ['Echo cancellation (under Original sound)', 'OFF'],
           ['Automatically adjust mic volume', 'OFF']
         ]},
-        { t: 'note', label: 'Why bother every week', x: 'Zoom updates quietly reset these. And the sanctuary system hands Zoom a finished, balanced mix. Zoom’s helpful auto-adjusting and echo cancellation are built for a laptop mic, so they end up fighting the mix instead.' },
+        { t: 'note', label: 'Why check every week', x: 'Zoom updates can reset these. The sanctuary system sends Zoom a finished mix, and Zoom’s automatic volume and echo cancellation, which are built for a laptop mic, work against it.' },
         { t: 'p', x: 'The little **green microphone indicator** in the corner of the Zoom window is your confirmation that sound is actually reaching Zoom. If you’re unsure, run Zoom’s own *Test Speaker & Microphone*.' },
         { t: 'note', label: 'There are four more, but they are set once', x: 'Under **Settings → Audio → Advanced** there are four further settings that were changed to fix the piano sounding poor online. They are not part of the weekly check, but if music ever goes bad again they are the first place to look.' },
         { t: 'jump', to: '#/help/no-internet', icon: '🔧', x: 'If Zoom won’t connect at all' },
@@ -208,7 +208,7 @@ LNPC.operator = {
           'Turn the TV off.',
           'Press the same green-dot button on the rack to power it back down.'
         ]},
-        { t: 'note', label: 'The one rule', x: 'The computer and the TV can go in either order. What matters is that they get **powered off before anything is unplugged**. That is what keeps them alive for years instead of months.' }
+        { t: 'note', label: 'Power off before unplugging', x: 'The computer and the TV can be turned off in either order. Always **power them off before unplugging anything**, so they last.' }
       ]
     }
   ],
@@ -237,7 +237,7 @@ LNPC.musician = {
     { t: 'p', x: 'There are labeled wall jacks near the pulpit and lectern, labeled **Side Pulpit 1** and **Side Pulpit 2**, that take an ordinary XLR mic cable. More inputs (Plate 1 through 10) live in the rack for bigger setups.' },
     { t: 'p', x: 'They’re already wired through to the mixer. For **Side Pulpit 1 and 2**, plugging in really is the whole job: those channels are live with their levels already set.' },
     { t: 'warn', label: 'The Plate inputs are turned down', x: 'The **Plate 1 to 10** sockets in the rack are wired up but parked with their faders all the way down, because nothing normally lives on them. Plug into one and you will hear nothing until somebody raises that channel. Worth arranging before the service rather than during it.' },
-    { t: 'note', label: 'The labels lie a little', x: 'The jack labeled **Side Pulpit 1** is where the piano mic is plugged in, and **Side Pulpit 2** is the vocal mic. The printed labels stayed as they were during setup, so don’t be thrown by the names.' },
+    { t: 'note', label: 'Jack labels', x: 'The jack labeled **Side Pulpit 1** is where the piano mic is plugged in, and **Side Pulpit 2** is the vocal mic. The labels were not changed during setup.' },
 
     { t: 'h', x: 'The piano' },
     { t: 'ul', x: [
@@ -262,7 +262,7 @@ LNPC.musician = {
     { t: 'stop', label: 'Never yank a live mic', x: 'Don’t unplug an instrument or piano mic while its channel is on. Phantom power plus an unplugged cable makes a loud pop that can damage the speakers. Turn the channel off first, then unplug.' },
 
     { t: 'h', x: 'The lectern mic' },
-    { t: 'p', x: 'The gooseneck mic at the lectern is a good microphone and it is **fine to move**. Bend it so it points at your mouth. That’s what it’s for.' },
+    { t: 'p', x: 'The gooseneck mic at the lectern **can be moved**. Bend it so it points at your mouth.' },
 
     { t: 'h', x: 'If two of you are on mics' },
     { t: 'p', x: 'The handheld, the lavalier and the lectern mic run through an automatic mixer. When two of them pick up the same voice, the system instantly keeps the one with the better signal and rests the other. You won’t hear it happen.' },
@@ -379,7 +379,7 @@ LNPC.listeningReceiver = {
       title: 'When the service is over',
       body: [
         { t: 'p', x: 'Hold the power button for **3 seconds** to switch it off, then put it back in the charging dock so it’s ready for whoever needs it next week.' },
-        { t: 'note', label: 'It won’t run out on you', x: 'A full charge lasts more than twenty hours, and a flat one is full again in under four.' }
+        { t: 'note', label: 'Battery', x: 'A full charge lasts more than twenty hours, and a flat one is full again in under four.' }
       ]
     }
   ],
@@ -397,7 +397,7 @@ LNPC.mixer = {
   title: 'The mixer',
   lede: 'Most Sundays need none of this. It’s here for whoever ends up doing the fine-tuning, and for the moment when something needs putting back.',
   body: [
-    { t: 'note', label: 'The one thing worth knowing', x: 'If everything sounds wrong, you can put every setting back to normal in four taps. It’s the **scene recall**, further down this page, and it is the safety net for the whole system.' },
+    { t: 'note', label: 'Resetting the mixer', x: 'If everything sounds wrong, the **scene recall** further down this page puts every setting back to normal in four taps.' },
 
     { t: 'h', x: 'What’s on each channel' },
     { t: 'rows', x: [
@@ -411,7 +411,7 @@ LNPC.mixer = {
       ['CH8 · Plate2', 'Wall plate input 2'],
       ['Ambient', 'Room mic above the door, stream only']
     ]},
-    { t: 'note', label: 'Mind the labels', x: 'The channel labeled **S.Pulpit1** is the piano. The labels were left as printed during setup rather than renamed, so read them as “which jack” rather than “what’s plugged into it.” They can be renamed on the touchscreen if that ever gets confusing.' },
+    { t: 'note', label: 'Channel labels', x: 'The channel labeled **S.Pulpit1** is the piano. The labels name the jack, not what is plugged into it. They can be renamed on the touchscreen if needed.' },
     { t: 'p', x: 'Scrolling further gets you the rest of the plate inputs (through Plate 8), a spare channel, and the ambient mic. The ambient mic is the one above the sanctuary door. It gives people watching online a sense of a room with people in it, and it never goes to the room speakers.' },
 
     { t: 'h', x: 'Three destinations, one channel' },
@@ -423,7 +423,7 @@ LNPC.mixer = {
     ]},
     { t: 'p', x: 'That’s how the piano reaches people online and people with hearing aids without also filling a room that already has a piano in it.' },
     { t: 'p', x: 'To change just one of them: **select the channel**, then turn the knob for A, B or C. Left is quieter, right is louder, and the other two destinations don’t move.' },
-    { t: 'note', label: 'The common request', x: 'If people online say the piano is too loud and the room is fine, that’s **B on the piano channel**, not the channel fader.' },
+    { t: 'note', label: 'Piano too loud online', x: 'If people online say the piano is too loud and the room is fine, turn down **B on the piano channel**, not the channel fader.' },
 
     { t: 'h', x: 'Finding your way around' },
     { t: 'ul', x: [
@@ -454,7 +454,7 @@ LNPC.mixer = {
     { t: 'note', label: 'Where it is already on', x: 'As things stand, **CH3 (the piano)** and **CH5 (the lectern)** have +48V switched on, because those channels are dedicated to mics that always need it. Everything else, including the **Plate** channels a visiting musician would use, is off. So if somebody turns up with an instrument mic, that is the case where you have to switch it on.' },
 
     { t: 'h', x: 'Switching phantom power on for a channel' },
-    { t: 'p', x: 'In short: plug the mic in first, pull the channel’s level right down, open the channel from the Home screen and touch **+48V**, which turns red. Then set the gain and bring the level up. Reverse it the same way afterwards: level down, +48V off, then unplug.' },
+    { t: 'p', x: 'Plug the mic in first, pull the channel’s level down, open the channel from the Home screen and touch **+48V**, which turns orange. Then set the gain and bring the level up. Afterwards: level down, +48V off, then unplug.' },
     { t: 'p', x: 'The full walkthrough, including which mics need it and how to set the gain, has its own page.' },
     { t: 'jump', to: '#/add-mic', icon: '🎻', x: 'Adding a mic for a guest musician' },
 
@@ -512,7 +512,7 @@ LNPC.help = {
           'Check the amplifier’s power light in the rack.',
           'If several things look wrong at once, [recall `ALS-Starting File`](#/mixer).'
         ]},
-        { t: 'note', label: 'Worth knowing', x: 'All the mics come up live on their own when the rack powers up, so “someone forgot to switch the mic on at the mixer” isn’t usually the answer. Look at the mic in someone’s hand first.' }
+        { t: 'note', label: 'Mics are on by default', x: 'All the mics come on when the rack powers up. If one is silent, check the mic itself first.' }
       ]
     },
     {
@@ -527,7 +527,7 @@ LNPC.help = {
           'Give Zoom a moment, or close and reopen it, once you’re back online.'
         ]},
         { t: 'warn', label: 'Don’t connect the PC to AV Net', x: '`AV Net` is the mixer’s own private network and it has **no internet on it at all**. It exists so an iPad can control the mixer, nothing more. If the computer ends up on `AV Net`, Zoom will fail with exactly this symptom. Switch it back to `lnpc`.' },
-        { t: 'note', label: 'Is it just us?', x: 'Check whether your phone has trouble on the church wi-fi too. If the whole building is offline, that’s an internet outage rather than an AV fault. The room sound will keep working normally, and the stream simply has to wait it out.' },
+        { t: 'note', label: 'Check the church wi-fi', x: 'Check whether your phone can get online on the church wi-fi. If the whole building is offline, that is an internet outage rather than an AV fault. The room sound keeps working, and the stream has to wait until the internet is back.' },
         { t: 'jump', to: '#/help/stream-sound', icon: '🔧', x: 'Zoom connects, but nobody can hear anything' }
       ]
     },
@@ -577,7 +577,7 @@ LNPC.help = {
         ]},
         { t: 'warn', label: 'Two different settings share a name', x: 'There is an **echo cancellation** checkbox under Original sound, which stays **off**, and a separate **echo cancellation** dropdown under Audio → Advanced, which is set to **Low**. They are different controls. Both values above are correct, even though they look like they contradict each other.' },
         { t: 'open', x: 'The two Windows settings being **Off** is the confirmed part. The Low and Auto values are from memory and are being double-checked at the cart.' },
-        { t: 'note', label: 'Why this can come back', x: 'The Windows ones change a system setting rather than a Zoom one, so a Windows update or a new audio driver can quietly switch them back on. If music was fine for months and then went bad on its own, check here first.' }
+        { t: 'note', label: 'If it happens again', x: 'The two Windows settings are system settings, not Zoom settings, so a Windows update or a new audio driver can turn them back on. If music sounds bad after months of being fine, check here first.' }
       ]
     },
     {
@@ -641,7 +641,7 @@ LNPC.help = {
         { t: 'p', x: 'Two things cause this, and from a few feet away they look identical. Check them in this order.' },
 
         { t: 'h', x: '1. The TV has switched itself off' },
-        { t: 'p', x: 'If the computer is on but **Zoom isn’t running yet**, the PC goes to sleep, and the TV, seeing no signal, switches itself off about ten minutes later. Nothing is broken.' },
+        { t: 'p', x: 'If the computer is on but **Zoom isn’t running yet**, the PC goes to sleep, and the TV, seeing no signal, switches itself off about ten minutes later.' },
         { t: 'p', x: 'Turn it back on with the power button on the **remote**, or with the button on the TV itself, on the right-hand side if you’re facing the TV and on your left if you’re standing behind it.' },
         { t: 'note', label: 'This one can be switched off for good', x: 'The ten-minute shutoff is an energy-saving setting that VIZIO turns on by default, and it can simply be disabled: **Menu → System → Timers → Auto Power Off → Off**. Worth doing once on a quiet weekday, and then it stops happening at all.' },
 
@@ -684,7 +684,7 @@ LNPC.help = {
           'Check the iPad is joined to `AV Net` and not the church’s ordinary wi-fi. They’re different networks.',
           'Still nothing? The everyday system doesn’t need the iPad at all. The mixer touchscreen does everything. Carry on with the service and sort this out afterwards.'
         ]},
-        { t: 'note', label: 'This isn’t a Sunday emergency', x: 'The wireless control is a convenience, not a requirement. Nothing about the service depends on it.' }
+        { t: 'note', label: 'Not needed for the service', x: 'The iPad control is optional. The service does not depend on it.' }
       ]
     },
     {
@@ -783,7 +783,7 @@ LNPC.addMic = {
   lede: 'For when someone brings a cello, a violin, or a second voice. About ten minutes at the rack, and far easier before people arrive than during the prelude.',
   intro: [
     { t: 'p', x: 'These are Luke’s steps from Audio Logic Systems, with his photos of each screen. His example is the first instrument mic, plugged into **Plate 1**, which is **channel 7**.' },
-    { t: 'note', label: 'The three that matter most', x: 'In Luke’s words, the most important steps are: phantom power on for the microphone, the channel turned on, and the gain set so the instrument sits in the middle bar. Get the gain right and the rest is easy to mix.' },
+    { t: 'note', label: 'Key steps', x: 'Turn on phantom power if the mic needs it, make sure the channel is on, and set the gain so the instrument sits in the middle bar. Once the gain is right, the rest is easy to mix.' },
 
     { t: 'h', x: 'Before you start: does this mic need power?' },
     { t: 'p', x: 'Some microphones need the mixer to send power to them down the cable. It is called **phantom power**, and on the mixer it is a button marked **+48V**. Other mics should not be given it. So the first job is knowing which kind you are holding.' },
@@ -856,7 +856,7 @@ LNPC.addMic = {
         { t: 'img', src: 'assets/img/addmic-5-48v.jpg', w: 900, h: 785,
           alt: 'The INPUT screen for channel 7 with the +48V button lit orange and the analog gain slider at plus 24',
           caption: '+48V lit orange. The gain slider sits just below it.' },
-        { t: 'warn', label: 'A pop to avoid', x: 'Yamaha’s manual advises pulling the channel down before switching +48V on or off, because doing it with the channel up can make a loud pop in the speakers. If you raised the fader in the last step, drop it back down, press +48V, then bring it up again.' },
+        { t: 'warn', label: 'Avoiding a pop', x: 'Yamaha’s manual advises pulling the channel down before switching +48V on or off, because doing it with the channel up can make a loud pop in the speakers. If you raised the fader in the last step, drop it back down, press +48V, then bring it up again.' },
         { t: 'note', label: 'Orange, but still silent?', x: 'There is a separate **+48V Master** switch in the mixer’s setup screen. While that is off, no channel gets power whatever its own button says.' }
       ]
     },
@@ -864,7 +864,7 @@ LNPC.addMic = {
       id: 'level',
       title: 'Set the gain so it sits in the middle bar',
       body: [
-        { t: 'p', x: 'Above the +48V button is a little set of five upright bars. They light as sound arrives. Ask the musician to play the way they will in the service, not politely, and drag the **A.Gain** slider until it is the **middle bar** that lights.' },
+        { t: 'p', x: 'Above the +48V button is a little set of five upright bars. They light as sound arrives. Ask the musician to play at the volume they will use in the service, and drag the **A.Gain** slider until the **middle bar** lights.' },
         { t: 'ul', x: [
           'Only the left bars lighting: too low. Slide it right.',
           'The bars right of the middle lighting: too much. Slide it back.'
@@ -940,12 +940,12 @@ LNPC.addMic = {
           'Turn **+48V** off.',
           'Then unplug the mic and put it back in its case.'
         ]},
-        { t: 'note', label: 'Leave the levels where they are', x: 'Luke’s advice is to leave the gain and all the levels as you set them. Next time the channel only needs turning on and +48V switching back on, which saves most of the work.' }
+        { t: 'note', label: 'Leave the levels where they are', x: 'Leave the gain and all the levels as you set them. Next time, the channel only needs turning on and +48V switching back on.' }
       ]
     }
   ],
   after: [
-    { t: 'h', x: 'Worth knowing' },
+    { t: 'h', x: 'Saving a setup' },
     { t: 'warn', label: 'Recalling a scene can undo all of this', x: 'Settings made by hand last until somebody recalls a scene. When a scene was recalled during the first walkthrough, Plate 1 went straight back to all the way down. So don’t recall between setting up and the service.' },
     { t: 'note', label: 'Keeping a setup for good', x: 'A setup you will want again, Christmas with the string players say, can be stored as a scene of its own. Open **Scenes**, touch a **blank** row, touch **Store**, name it and press OK. Always a blank row, so nothing existing gets overwritten.' },
 
@@ -968,7 +968,7 @@ LNPC.addMic = {
 
 LNPC.share = {
   title: 'Showing a video or playing audio',
-  lede: 'For when the room and the people online should see and hear the same clip. The good news first: Zoom never plays your own share back at you.',
+  lede: 'For when the room and the people online should see and hear the same clip. Zoom does not play your own share back to you.',
   intro: [
     { t: 'h', x: 'Share from the cart computer' },
     { t: 'p', x: 'The steps below assume the clip is on the cart computer, the one already running the meeting. That is the easy way: one machine, one person, and nothing else in the room joined to Zoom.' },
@@ -978,9 +978,9 @@ LNPC.share = {
     { t: 'ul', x: [
       '**To the people online:** when you tick **Share sound**, Zoom sends the computer’s sound straight down the wire. It is a clean copy and no microphone is involved.',
       '**To the room:** the clip plays out of the computer’s own speaker, once. Zoom does not send it back to you, so nothing comes around a second time.',
-      '**The catch:** the microphones in the room hear that speaker, and the mixer sends what they hear to Zoom as well. So people online get the clip twice, a clean copy and a roomy late one on top of it.'
+      '**The room mics:** they hear that speaker, and the mixer sends what they hear to Zoom as well. So people online hear the clip twice: a clear copy, and a second, slightly delayed one with room echo.'
     ]},
-    { t: 'note', label: 'Why Zoom doesn’t tidy that up', x: 'Normally Zoom’s echo cancellation would remove the second copy. Ours is switched off on purpose, because it wrecks live music. So for the length of a clip, the fix is done by hand: mute the microphone in Zoom.' }
+    { t: 'note', label: 'Why Zoom doesn’t remove it', x: 'Zoom’s echo cancellation would normally remove the second copy, but it is turned off here because it harms live music. Muting the microphone in Zoom during the clip solves it.' }
   ],
   steps: [
     {
@@ -1025,7 +1025,7 @@ LNPC.share = {
       title: 'Stop sharing, then unmute',
       body: [
         { t: 'p', x: 'Click **Stop Share**, then **Unmute**.' },
-        { t: 'stop', label: 'Don’t walk away muted', x: 'Until you unmute, people online hear nothing of the service at all. This is the one mistake in the whole procedure that really matters.' }
+        { t: 'stop', label: 'Don’t walk away muted', x: 'Until you unmute, people online hear nothing of the service.' }
       ]
     }
   ],
